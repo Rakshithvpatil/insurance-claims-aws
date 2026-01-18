@@ -1,0 +1,68 @@
+-----------------------------------------------------------------------------------------------------------------
+|                                                DescribeAlarms                                                 |
++---------------------------------------------------------------------------------------------------------------+
+[2m[33m|[0m|                                                MetricAlarms                                                 |[2m[33m|[0m
+[2m[33m|[0m+--------------------------------------+----------------------------------------------------------------------+[2m[33m|[0m
+[2m[33m|[0m|  [1m[34mActionsEnabled[0m                      |  [1m[34mTrue[0m                                                                |[2m[33m|[0m
+[2m[33m|[0m|  [1m[34mAlarmArn[0m                            |  [1m[34marn:aws:cloudwatch:us-east-1:419154172511:alarm:GlueJobFailures[0m     |[2m[33m|[0m
+[2m[33m|[0m|  [1m[34mAlarmConfigurationUpdatedTimestamp[0m  |  [1m[34m2026-01-14T07:15:57.778000+00:00[0m                                    |[2m[33m|[0m
+[2m[33m|[0m|  [1m[34mAlarmDescription[0m                    |  [1m[34mAlert when Glue job has failed tasks[0m                                |[2m[33m|[0m
+[2m[33m|[0m|  [1m[34mAlarmName[0m                           |  [1m[34mGlueJobFailures[0m                                                     |[2m[33m|[0m
+[2m[33m|[0m|  [1m[34mComparisonOperator[0m                  |  [1m[34mGreaterThanThreshold[0m                                                |[2m[33m|[0m
+[2m[33m|[0m|  [1m[34mEvaluationPeriods[0m                   |  [1m[34m1[0m                                                                   |[2m[33m|[0m
+[2m[33m|[0m|  [1m[34mMetricName[0m                          |  [1m[34mglue.driver.aggregate.numFailedTasks[0m                                |[2m[33m|[0m
+[2m[33m|[0m|  [1m[34mNamespace[0m                           |  [1m[34mGlue[0m                                                                |[2m[33m|[0m
+[2m[33m|[0m|  [1m[34mPeriod[0m                              |  [1m[34m300[0m                                                                 |[2m[33m|[0m
+[2m[33m|[0m|  [1m[34mStateReason[0m                         |  [1m[34mUnchecked: Initial alarm creation[0m                                   |[2m[33m|[0m
+[2m[33m|[0m|  [1m[34mStateTransitionedTimestamp[0m          |  [1m[34m2026-01-14T07:15:57.778000+00:00[0m                                    |[2m[33m|[0m
+[2m[33m|[0m|  [1m[34mStateUpdatedTimestamp[0m               |  [1m[34m2026-01-14T07:15:57.778000+00:00[0m                                    |[2m[33m|[0m
+[2m[33m|[0m|  [1m[34mStateValue[0m                          |  [1m[34mINSUFFICIENT_DATA[0m                                                   |[2m[33m|[0m
+[2m[33m|[0m|  [1m[34mStatistic[0m                           |  [1m[34mSum[0m                                                                 |[2m[33m|[0m
+[2m[33m|[0m|  [1m[34mThreshold[0m                           |  [1m[34m1.0[0m                                                                 |[2m[33m|[0m
+[2m[33m|[0m|  [1m[34mUnit[0m                                |  [1m[34m[0m                                                                    |[2m[33m|[0m
+[2m[33m|[0m+--------------------------------------+----------------------------------------------------------------------+[2m[33m|[0m
+[2m[33m|[0m|                                                MetricAlarms                                                 |[2m[33m|[0m
+[2m[33m|[0m+-------------------------------------+-----------------------------------------------------------------------+[2m[33m|[0m
+[2m[33m|[0m|  [1m[34mActionsEnabled[0m                     |  [1m[34mTrue[0m                                                                 |[2m[33m|[0m
+[2m[33m|[0m|  [1m[34mAlarmArn[0m                           |  [1m[34marn:aws:cloudwatch:us-east-1:419154172511:alarm:HighValueClaimAlert[0m  |[2m[33m|[0m
+[2m[33m|[0m|  [1m[34mAlarmConfigurationUpdatedTimestamp[0m |  [1m[34m2026-01-14T07:15:57.613000+00:00[0m                                     |[2m[33m|[0m
+[2m[33m|[0m|  [1m[34mAlarmDescription[0m                   |  [1m[34mAlert when claim exceeds $50,000[0m                                     |[2m[33m|[0m
+[2m[33m|[0m|  [1m[34mAlarmName[0m                          |  [1m[34mHighValueClaimAlert[0m                                                  |[2m[33m|[0m
+[2m[33m|[0m|  [1m[34mComparisonOperator[0m                 |  [1m[34mGreaterThanThreshold[0m                                                 |[2m[33m|[0m
+[2m[33m|[0m|  [1m[34mEvaluationPeriods[0m                  |  [1m[34m1[0m                                                                    |[2m[33m|[0m
+[2m[33m|[0m|  [1m[34mMetricName[0m                         |  [1m[34mClaimAmount[0m                                                          |[2m[33m|[0m
+[2m[33m|[0m|  [1m[34mNamespace[0m                          |  [1m[34mInsurance/Claims[0m                                                     |[2m[33m|[0m
+[2m[33m|[0m|  [1m[34mPeriod[0m                             |  [1m[34m300[0m                                                                  |[2m[33m|[0m
+[2m[33m|[0m|  [1m[34mStateReason[0m                        |  [1m[34mUnchecked: Initial alarm creation[0m                                    |[2m[33m|[0m
+[2m[33m|[0m|  [1m[34mStateTransitionedTimestamp[0m         |  [1m[34m2026-01-14T07:15:57.613000+00:00[0m                                     |[2m[33m|[0m
+[2m[33m|[0m|  [1m[34mStateUpdatedTimestamp[0m              |  [1m[34m2026-01-14T07:15:57.613000+00:00[0m                                     |[2m[33m|[0m
+[2m[33m|[0m|  [1m[34mStateValue[0m                         |  [1m[34mINSUFFICIENT_DATA[0m                                                    |[2m[33m|[0m
+[2m[33m|[0m|  [1m[34mStatistic[0m                          |  [1m[34mMaximum[0m                                                              |[2m[33m|[0m
+[2m[33m|[0m|  [1m[34mThreshold[0m                          |  [1m[34m50000.0[0m                                                              |[2m[33m|[0m
+[2m[33m|[0m|  [1m[34mUnit[0m                               |  [1m[34mNone[0m                                                                 |[2m[33m|[0m
+[2m[33m|[0m+-------------------------------------+-----------------------------------------------------------------------+[2m[33m|[0m
+[2m[33m|[0m|                                                MetricAlarms                                                 |[2m[33m|[0m
+[2m[33m|[0m+--------------------------------------+----------------------------------------------------------------------+[2m[33m|[0m
+[2m[33m|[0m|  [1m[34mActionsEnabled[0m                      |  [1m[34mTrue[0m                                                                |[2m[33m|[0m
+[2m[33m|[0m|  [1m[34mAlarmArn[0m                            |  [1m[34marn:aws:cloudwatch:us-east-1:419154172511:alarm:LambdaErrorRate[0m     |[2m[33m|[0m
+[2m[33m|[0m|  [1m[34mAlarmConfigurationUpdatedTimestamp[0m  |  [1m[34m2026-01-14T07:15:57.687000+00:00[0m                                    |[2m[33m|[0m
+[2m[33m|[0m|  [1m[34mAlarmDescription[0m                    |  [1m[34mAlert when Lambda errors exceed 5 in 5 minutes[0m                      |[2m[33m|[0m
+[2m[33m|[0m|  [1m[34mAlarmName[0m                           |  [1m[34mLambdaErrorRate[0m                                                     |[2m[33m|[0m
+[2m[33m|[0m|  [1m[34mComparisonOperator[0m                  |  [1m[34mGreaterThanThreshold[0m                                                |[2m[33m|[0m
+[2m[33m|[0m|  [1m[34mEvaluationPeriods[0m                   |  [1m[34m2[0m                                                                   |[2m[33m|[0m
+[2m[33m|[0m|  [1m[34mMetricName[0m                          |  [1m[34mErrors[0m                                                              |[2m[33m|[0m
+[2m[33m|[0m|  [1m[34mNamespace[0m                           |  [1m[34mAWS/Lambda[0m                                                          |[2m[33m|[0m
+[2m[33m|[0m|  [1m[34mPeriod[0m                              |  [1m[34m300[0m                                                                 |[2m[33m|[0m
+[2m[33m|[0m|  [1m[34mStateReason[0m                         |  [1m[34mUnchecked: Initial alarm creation[0m                                   |[2m[33m|[0m
+[2m[33m|[0m|  [1m[34mStateTransitionedTimestamp[0m          |  [1m[34m2026-01-14T07:15:57.687000+00:00[0m                                    |[2m[33m|[0m
+[2m[33m|[0m|  [1m[34mStateUpdatedTimestamp[0m               |  [1m[34m2026-01-14T07:15:57.687000+00:00[0m                                    |[2m[33m|[0m
+[2m[33m|[0m|  [1m[34mStateValue[0m                          |  [1m[34mINSUFFICIENT_DATA[0m                                                   |[2m[33m|[0m
+[2m[33m|[0m|  [1m[34mStatistic[0m                           |  [1m[34mSum[0m                                                                 |[2m[33m|[0m
+[2m[33m|[0m|  [1m[34mThreshold[0m                           |  [1m[34m5.0[0m                                                                 |[2m[33m|[0m
+[2m[33m|[0m|  [1m[34mUnit[0m                                |  [1m[34m[0m                                                                    |[2m[33m|[0m
+[2m[33m|[0m+--------------------------------------+----------------------------------------------------------------------+[2m[33m|[0m
+[2m[33m|[0m[2m[33m|[0m|                                                Dimensions                                                 |[2m[33m|[0m[2m[33m|[0m
+[2m[33m|[0m[2m[33m|[0m+------------------------+----------------------------------------------------------------------------------+[2m[33m|[0m[2m[33m|[0m
+[2m[33m|[0m[2m[33m|[0m|  [1m[34mName[0m                  |  [1m[34mFunctionName[0m                                                                    |[2m[33m|[0m[2m[33m|[0m
+[2m[33m|[0m[2m[33m|[0m|  [1m[34mValue[0m                 |  [1m[34minsurance-claim-validator[0m                                                       |[2m[33m|[0m[2m[33m|[0m
+[2m[33m|[0m[2m[33m|[0m+------------------------+----------------------------------------------------------------------------------+[2m[33m|[0m[2m[33m|[0m
